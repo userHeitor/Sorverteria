@@ -1,0 +1,152 @@
+@use '@angular/material' as mat;
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+
+  // Campos um pouco mais baixos na barra de filtros
+  @include mat.form-field-overrides(
+    (
+      container-height: 44px,
+      container-vertical-padding: 10px,
+    )
+  );
+}
+
+.filtro-categoria {
+  width: 200px;
+}
+
+.filtro-preco {
+  width: 150px;
+}
+
+.espacador {
+  flex: 1;
+}
+
+.opcao-coluna {
+  padding: 0 12px;
+}
+
+.busca-ativa {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 20px 12px;
+  padding: 4px 4px 4px 12px;
+  border-radius: 8px;
+  background: var(--mat-sys-primary-container);
+  color: var(--mat-sys-on-primary-container);
+
+  span {
+    flex: 1;
+  }
+}
+
+.barra-progresso {
+  height: 4px;
+}
+
+.tabela-rolavel {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 720px;
+
+  @include mat.table-overrides(
+    (
+      background-color: transparent,
+    )
+  );
+}
+
+mat-paginator {
+  @include mat.paginator-overrides(
+    (
+      container-background-color: transparent,
+    )
+  );
+}
+
+th.mat-mdc-header-cell {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: #f9fafb;
+}
+
+tr.mat-mdc-row:hover {
+  background: #f9fafb;
+}
+
+.id {
+  color: #6b7280;
+}
+
+.nome {
+  font-weight: 500;
+}
+
+.descricao {
+  display: block;
+  max-width: 320px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: #4b5563;
+}
+
+.mat-column-id {
+  width: 72px;
+}
+
+.mat-column-price {
+  white-space: nowrap;
+}
+
+.celula-acoes {
+  width: 128px;
+  text-align: right;
+  white-space: nowrap;
+  text-overflow: clip; // nunca troca o botão de excluir por "…"
+}
+
+.botao-excluir {
+  @include mat.icon-button-overrides(
+    (
+      icon-color: var(--mat-sys-error),
+    )
+  );
+}
+
+.sem-resultados {
+  padding: 40px 16px;
+  text-align: center;
+  color: #6b7280;
+
+  mat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 40px;
+  }
+
+  p {
+    margin: 8px 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .filtros {
+    padding: 12px;
+  }
+
+  .filtro-categoria,
+  .filtro-preco {
+    width: 100%;
+  }
+}

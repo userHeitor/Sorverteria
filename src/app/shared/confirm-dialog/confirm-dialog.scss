@@ -1,0 +1,30 @@
+@use '@angular/material' as mat;
+
+.titulo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icone-perigo {
+  color: var(--mat-sys-error);
+}
+
+.destaque {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--mat-sys-surface-container);
+  color: var(--mat-sys-on-surface);
+  font-weight: 500;
+}
+
+// Botão vermelho para ações destrutivas (ex.: excluir)
+.botao-perigo {
+  @include mat.button-overrides(
+    (
+      filled-container-color: var(--mat-sys-error),
+      filled-label-text-color: var(--mat-sys-on-error),
+    )
+  );
+}

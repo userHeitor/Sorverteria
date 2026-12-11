@@ -1,0 +1,256 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Sorvete de Chocolate Belga",
+      "description": "Copinho com 2 bolas de sorvete cremoso de chocolate belga 54% cacau.",
+      "price": 12.9,
+      "category": "Sorvete de Massa"
+    },
+    {
+      "id": 2,
+      "name": "Picolé de Limão",
+      "description": "Picolé de fruta feito com suco de limão-taiti e raspas da casca.",
+      "price": 5.5,
+      "category": "Picolé"
+    },
+    {
+      "id": 3,
+      "name": "Milkshake de Chocolate Maltado",
+      "description": "Milkshake de chocolate com flocos crocantes de malte. Copo de 500 ml.",
+      "price": 19.9,
+      "category": "Milkshake"
+    },
+    {
+      "id": 4,
+      "name": "Açaí Tradicional 300 ml",
+      "description": "Açaí batido com banana, servido com granola e mel.",
+      "price": 14.9,
+      "category": "Açaí"
+    },
+    {
+      "id": 5,
+      "name": "Sundae de Chocolate",
+      "description": "Duas bolas de creme com calda quente de chocolate, chantilly e cereja.",
+      "price": 18.9,
+      "category": "Taça e Sundae"
+    },
+    {
+      "id": 6,
+      "name": "Pote Napolitano 2 L",
+      "description": "Pote de 2 litros com sorvete de chocolate, creme e morango.",
+      "price": 34.9,
+      "category": "Pote para Viagem"
+    },
+    {
+      "id": 7,
+      "name": "Sorvete de Pistache",
+      "description": "Copinho com 2 bolas de sorvete de pistache com pedaços de pistache torrado.",
+      "price": 16.9,
+      "category": "Sorvete de Massa"
+    },
+    {
+      "id": 8,
+      "name": "Picolé de Chocolate Trufado",
+      "description": "Picolé de chocolate ao leite com cobertura crocante de chocolate.",
+      "price": 8.9,
+      "category": "Picolé"
+    },
+    {
+      "id": 9,
+      "name": "Milkshake de Morango",
+      "description": "Milkshake de sorvete de morango com calda da fruta. Copo de 500 ml.",
+      "price": 17.9,
+      "category": "Milkshake"
+    },
+    {
+      "id": 10,
+      "name": "Açaí Tradicional 500 ml",
+      "description": "Açaí batido com banana, servido com granola, mel e leite em pó.",
+      "price": 19.9,
+      "category": "Açaí"
+    },
+    {
+      "id": 11,
+      "name": "Banana Split",
+      "description": "Banana, três bolas de sorvete, caldas variadas, chantilly e amendoim.",
+      "price": 24.9,
+      "category": "Taça e Sundae"
+    },
+    {
+      "id": 12,
+      "name": "Pote de Chocolate 1,5 L",
+      "description": "Pote de 1,5 litro de sorvete de chocolate com raspas.",
+      "price": 29.9,
+      "category": "Pote para Viagem"
+    },
+    {
+      "id": 13,
+      "name": "Sorvete de Morango",
+      "description": "Copinho com 2 bolas de sorvete de morango feito com a fruta fresca.",
+      "price": 11.9,
+      "category": "Sorvete de Massa"
+    },
+    {
+      "id": 14,
+      "name": "Picolé de Milho Verde",
+      "description": "Picolé cremoso de milho verde, receita tradicional da casa.",
+      "price": 6.5,
+      "category": "Picolé"
+    },
+    {
+      "id": 15,
+      "name": "Milkshake de Doce de Leite",
+      "description": "Milkshake de doce de leite com calda de caramelo. Copo de 500 ml.",
+      "price": 18.9,
+      "category": "Milkshake"
+    },
+    {
+      "id": 16,
+      "name": "Açaí com Morango 500 ml",
+      "description": "Açaí com morangos frescos, leite condensado e granola.",
+      "price": 22.9,
+      "category": "Açaí"
+    },
+    {
+      "id": 17,
+      "name": "Petit Gâteau com Sorvete",
+      "description": "Bolinho quente de chocolate com uma bola de sorvete de creme.",
+      "price": 26.9,
+      "category": "Taça e Sundae"
+    },
+    {
+      "id": 18,
+      "name": "Pote de Pistache 1 L",
+      "description": "Pote de 1 litro de sorvete de pistache artesanal.",
+      "price": 49.9,
+      "category": "Pote para Viagem"
+    },
+    {
+      "id": 19,
+      "name": "Sorvete de Doce de Leite",
+      "description": "Copinho com 2 bolas de sorvete de doce de leite com calda caseira.",
+      "price": 12.9,
+      "category": "Sorvete de Massa"
+    },
+    {
+      "id": 20,
+      "name": "Picolé de Uva",
+      "description": "Picolé refrescante feito com suco de uva integral.",
+      "price": 5.5,
+      "category": "Picolé"
+    },
+    {
+      "id": 21,
+      "name": "Milkshake de Baunilha",
+      "description": "Milkshake clássico de baunilha com chantilly. Copo de 500 ml.",
+      "price": 16.9,
+      "category": "Milkshake"
+    },
+    {
+      "id": 22,
+      "name": "Açaí Zero Açúcar 300 ml",
+      "description": "Açaí puro sem adição de açúcar, com frutas da estação.",
+      "price": 16.9,
+      "category": "Açaí"
+    },
+    {
+      "id": 23,
+      "name": "Sundae de Morango",
+      "description": "Duas bolas de creme com calda de morango e pedaços da fruta.",
+      "price": 18.9,
+      "category": "Taça e Sundae"
+    },
+    {
+      "id": 24,
+      "name": "Pote de Flocos 2 L",
+      "description": "Pote de 2 litros de sorvete de creme com flocos de chocolate.",
+      "price": 32.9,
+      "category": "Pote para Viagem"
+    },
+    {
+      "id": 25,
+      "name": "Sorvete de Flocos",
+      "description": "Copinho com 2 bolas de sorvete de creme com flocos de chocolate.",
+      "price": 10.9,
+      "category": "Sorvete de Massa"
+    },
+    {
+      "id": 26,
+      "name": "Paleta Mexicana de Morango",
+      "description": "Paleta de morango recheada com leite condensado.",
+      "price": 14.9,
+      "category": "Picolé"
+    },
+    {
+      "id": 27,
+      "name": "Milkshake de Paçoca",
+      "description": "Milkshake de amendoim com paçoca esfarelada por cima. Copo de 500 ml.",
+      "price": 18.9,
+      "category": "Milkshake"
+    },
+    {
+      "id": 28,
+      "name": "Açaí na Tigela 700 ml",
+      "description": "Tigela de açaí com banana, morango, kiwi, granola e mel.",
+      "price": 29.9,
+      "category": "Açaí"
+    },
+    {
+      "id": 29,
+      "name": "Taça Colegial",
+      "description": "Sorvete de creme com frutas picadas, calda de chocolate e chantilly.",
+      "price": 22.9,
+      "category": "Taça e Sundae"
+    },
+    {
+      "id": 30,
+      "name": "Pote de Morango Zero Lactose 1,5 L",
+      "description": "Pote de 1,5 litro de sorvete de morango sem lactose.",
+      "price": 39.9,
+      "category": "Pote para Viagem"
+    },
+    {
+      "id": 31,
+      "name": "Sorvete de Coco Queimado",
+      "description": "Copinho com 2 bolas de sorvete de coco com coco caramelizado.",
+      "price": 11.9,
+      "category": "Sorvete de Massa"
+    },
+    {
+      "id": 32,
+      "name": "Paleta Mexicana de Maracujá",
+      "description": "Paleta de maracujá com recheio cremoso de brigadeiro branco.",
+      "price": 13.9,
+      "category": "Picolé"
+    },
+    {
+      "id": 33,
+      "name": "Milkshake de Cookies",
+      "description": "Milkshake de creme com pedaços de cookies de chocolate. Copo de 500 ml.",
+      "price": 19.9,
+      "category": "Milkshake"
+    },
+    {
+      "id": 34,
+      "name": "Açaí com Cupuaçu 500 ml",
+      "description": "Açaí batido com creme de cupuaçu e calda de chocolate.",
+      "price": 21.9,
+      "category": "Açaí"
+    },
+    {
+      "id": 35,
+      "name": "Sundae de Caramelo Salgado",
+      "description": "Duas bolas de baunilha com calda de caramelo salgado e castanhas.",
+      "price": 19.9,
+      "category": "Taça e Sundae"
+    },
+    {
+      "id": 36,
+      "name": "Pote de Doce de Leite 1 L",
+      "description": "Pote de 1 litro de sorvete de doce de leite com calda.",
+      "price": 27.9,
+      "category": "Pote para Viagem"
+    }
+  ]
+}

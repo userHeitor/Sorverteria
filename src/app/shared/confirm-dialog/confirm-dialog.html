@@ -1,0 +1,18 @@
+<h2 mat-dialog-title class="titulo">
+  <mat-icon [class.icone-perigo]="dados.perigo">{{ dados.perigo ? 'warning' : 'help' }}</mat-icon>
+  {{ dados.titulo }}
+</h2>
+
+<mat-dialog-content>
+  <p>{{ dados.mensagem }}</p>
+  @if (dados.destaque) {
+    <p class="destaque">{{ dados.destaque }}</p>
+  }
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+  <button mat-button [mat-dialog-close]="false">{{ dados.textoCancelar ?? 'Cancelar' }}</button>
+  <button mat-flat-button [class.botao-perigo]="dados.perigo" [mat-dialog-close]="true">
+    {{ dados.textoConfirmar ?? 'Confirmar' }}
+  </button>
+</mat-dialog-actions>

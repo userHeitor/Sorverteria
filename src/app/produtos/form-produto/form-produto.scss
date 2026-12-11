@@ -1,0 +1,40 @@
+.titulo-com-voltar {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.barra-progresso {
+  height: 4px;
+}
+
+// Formulário responsivo: 2 colunas no desktop, 1 coluna no celular
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 16px;
+  padding: 24px;
+}
+
+.largura-total {
+  grid-column: 1 / -1;
+}
+
+.acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .formulario {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .acoes {
+    flex-direction: column-reverse;
+  }
+}

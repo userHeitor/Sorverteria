@@ -1,0 +1,132 @@
+// Tema do Angular Material (Material Design 3).
+// O mixin mat.theme() gera as variáveis CSS --mat-sys-* usadas por todos os componentes.
+@use '@angular/material' as mat;
+
+html {
+  height: 100%;
+  color-scheme: light;
+
+  @include mat.theme(
+    (
+      color: (
+        primary: mat.$rose-palette,
+        tertiary: mat.$cyan-palette,
+      ),
+      typography: Roboto,
+      density: 0,
+    )
+  );
+}
+
+body {
+  height: 100%;
+  margin: 0;
+  background: #f3f4f6;
+  color: var(--mat-sys-on-surface);
+  font: var(--mat-sys-body-medium);
+}
+
+// ---------- Estrutura comum das páginas ----------
+.pagina {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pagina-estreita {
+  max-width: 760px;
+}
+
+.cabecalho-pagina {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  h1 {
+    margin: 0;
+    font: var(--mat-sys-headline-small);
+  }
+
+  .subtitulo {
+    margin: 4px 0 0;
+    color: #6b7280;
+  }
+}
+
+.cartao {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow:
+    0 1px 3px rgb(0 0 0 / 8%),
+    0 1px 2px rgb(0 0 0 / 4%);
+}
+
+// ---------- Cores das categorias ----------
+// O valor do atributo vem do pipe customizado slug: [attr.data-categoria]="produto.category | slug"
+[data-categoria='acai'] {
+  --cor-categoria: #7e22ce;
+  --fundo-categoria: #f3e8ff;
+}
+
+[data-categoria='milkshake'] {
+  --cor-categoria: #be185d;
+  --fundo-categoria: #fce7f3;
+}
+
+[data-categoria='picole'] {
+  --cor-categoria: #a16207;
+  --fundo-categoria: #fef9c3;
+}
+
+[data-categoria='pote-para-viagem'] {
+  --cor-categoria: #1d4ed8;
+  --fundo-categoria: #dbeafe;
+}
+
+[data-categoria='sorvete-de-massa'] {
+  --cor-categoria: #9a3412;
+  --fundo-categoria: #ffedd5;
+}
+
+[data-categoria='taca-e-sundae'] {
+  --cor-categoria: #047857;
+  --fundo-categoria: #d1fae5;
+}
+
+.chip-categoria {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--fundo-categoria, #f3f4f6);
+  color: var(--cor-categoria, #374151);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+// ---------- Snackbars de feedback (classes passadas em panelClass) ----------
+.snack-sucesso {
+  @include mat.snack-bar-overrides(
+    (
+      container-color: #166534,
+      supporting-text-color: #ffffff,
+      button-color: #bbf7d0,
+    )
+  );
+}
+
+.snack-erro {
+  @include mat.snack-bar-overrides(
+    (
+      container-color: #b91c1c,
+      supporting-text-color: #ffffff,
+      button-color: #fecaca,
+    )
+  );
+}

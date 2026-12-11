@@ -1,0 +1,146 @@
+@use '@angular/material' as mat;
+
+:host {
+  display: block;
+  height: 100%;
+}
+
+.layout {
+  height: 100%;
+  background: transparent;
+}
+
+// ---------- Menu lateral escuro (como no exemplo do enunciado) ----------
+.menu-lateral {
+  width: 248px;
+  border-right: none;
+
+  @include mat.sidenav-overrides(
+    (
+      container-background-color: #1f2937,
+      container-text-color: #f9fafb,
+      container-shape: 0,
+    )
+  );
+
+  @include mat.list-overrides(
+    (
+      list-item-label-text-color: #d1d5db,
+      list-item-leading-icon-color: #9ca3af,
+      list-item-hover-label-text-color: #ffffff,
+      list-item-hover-leading-icon-color: #ffffff,
+      list-item-hover-state-layer-color: #ffffff,
+      list-item-focus-label-text-color: #ffffff,
+      list-item-focus-state-layer-color: #ffffff,
+    )
+  );
+
+  mat-nav-list {
+    padding: 8px;
+  }
+
+  .mat-mdc-list-item {
+    margin-bottom: 4px;
+    border-radius: 8px;
+  }
+
+  .ativo {
+    background: #374151;
+    box-shadow: inset 3px 0 0 var(--mat-sys-primary-fixed-dim);
+
+    .mat-icon {
+      color: var(--mat-sys-primary-fixed-dim);
+    }
+  }
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 64px;
+  padding: 0 20px;
+  border-bottom: 1px solid #374151;
+
+  > div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  strong {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  span {
+    color: #9ca3af;
+    font-size: 12px;
+  }
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--mat-sys-primary-fixed-dim);
+  color: #1f2937;
+  font-size: 24px;
+  line-height: 36px;
+  text-align: center;
+}
+
+// ---------- Barra superior ----------
+.barra-superior {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  gap: 8px;
+  border-bottom: 1px solid #e5e7eb;
+
+  @include mat.toolbar-overrides(
+    (
+      container-background-color: #ffffff,
+      container-text-color: #111827,
+    )
+  );
+}
+
+.campo-busca {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: min(440px, 100%);
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f9fafb;
+  color: #6b7280;
+  font: var(--mat-sys-body-large);
+  cursor: text;
+
+  &:focus-within {
+    border-color: var(--mat-sys-primary);
+    background: #ffffff;
+  }
+
+  input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #111827;
+    font: inherit;
+  }
+}
+
+.conteudo {
+  padding: 24px;
+}
+
+@media (max-width: 600px) {
+  .conteudo {
+    padding: 16px 12px;
+  }
+}

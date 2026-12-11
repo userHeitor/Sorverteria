@@ -1,0 +1,37 @@
+{
+  "name": "gerenciamento-produtos",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "api": "json-server --watch db.json --port 3000",
+    "dev": "concurrently --names api,web --prefix-colors blue,magenta \"npm:api\" \"npm:start\"",
+    "reset-db": "node -e \"require('fs').copyFileSync('db.seed.json', 'db.json')\"",
+    "build": "ng build"
+  },
+  "private": true,
+  "packageManager": "npm@11.19.0",
+  "dependencies": {
+    "@angular/cdk": "^22.3.3",
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/material": "^22.3.3",
+    "@angular/platform-browser": "^22.3.0",
+    "@angular/router": "^22.3.0",
+    "@fontsource/roboto": "^5.3.1",
+    "material-icons": "^1.13.14",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.1",
+    "@angular/cli": "^22.3.1",
+    "@angular/compiler-cli": "^22.3.0",
+    "concurrently": "^10.1.0",
+    "json-server": "0.17.4",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2"
+  }
+}

@@ -1,0 +1,91 @@
+<section class="pagina">
+  <header class="cabecalho-pagina">
+    <div>
+      <h1>Dashboard</h1>
+      <p class="subtitulo">Resumo do cardápio da sorveteria.</p>
+    </div>
+    <a mat-flat-button routerLink="/produtos/novo">
+      <mat-icon>add</mat-icon>
+      Novo produto
+    </a>
+  </header>
+
+  @if (carregando()) {
+    <mat-progress-bar mode="indeterminate" />
+  } @else {
+    <div class="indicadores">
+      <div class="cartao indicador">
+        <mat-icon class="icone rosa">icecream</mat-icon>
+        <div>
+          <span class="rotulo">Produtos no cardápio</span>
+          <strong class="valor">{{ totalProdutos() }}</strong>
+        </div>
+      </div>
+      <div class="cartao indicador">
+        <mat-icon class="icone azul">category</mat-icon>
+        <div>
+          <span class="rotulo">Categorias</span>
+          <strong class="valor">{{ porCategoria().length }}</strong>
+        </div>
+      </div>
+      <div class="cartao indicador">
+        <mat-icon class="icone verde">payments</mat-icon>
+        <div>
+          <span class="rotulo">Preço médio</span>
+          <strong class="valor">{{ precoMedio() | currency }}</strong>
+        </div>
+      </div>
+      <div class="cartao indicador">
+        <mat-icon class="icone amarelo">workspace_premium</mat-icon>
+        <div>
+          <span class="rotulo">Mais caro</span>
+          <strong class="valor">{{ (maisCaro()?.price ?? 0) | currency }}</strong>
+          <span class="detalhe">{{ maisCaro()?.name ?? '—' }}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="paineis">
+      <div class="cartao painel">
+        <h2>Produtos por categoria</h2>
+        <p class="dica">Clique em uma categoria para ver a lista já filtrada.</p>
+        @for (categoria of porCategoria(); track categoria.nome) {
+          <a class="linha-categoria" routerLink="/produtos" [queryParams]="{ categoria: categoria.nome }">
+            <span class="chip-categoria" [attr.data-categoria]="categoria.nome | slug">{{ categoria.nome }}</span>
+            <span class="barra">
+              <span
+                class="preenchimento"
+                [attr.data-categoria]="categoria.nome | slug"
+                [style.width.%]="categoria.percentual"
+              ></span>
+            </span>
+            <span class="quantidade">{{ categoria.quantidade }}</span>
+          </a>
+        } @empty {
+          <p class="vazio">Nenhum produto cadastrado.</p>
+        }
+      </div>
+
+      <div class="cartao painel">
+        <h2>Cadastrados recentemente</h2>
+        <ul class="recentes">
+          @for (produto of recentes(); track produto.id) {
+            <li>
+              <a [routerLink]="['/produtos', produto.id, 'editar']">
+                <span class="nome">{{ produto.name }}</span>
+                <span class="categoria">{{ produto.category }}</span>
+              </a>
+              <span class="preco">{{ produto.price | currency }}</span>
+            </li>
+          } @empty {
+            <li class="vazio">Nenhum produto cadastrado.</li>
+          }
+        </ul>
+        <a mat-button routerLink="/produtos">
+          Ver todos os produtos
+          <mat-icon iconPositionEnd>arrow_forward</mat-icon>
+        </a>
+      </div>
+    </div>
+  }
+</section>
